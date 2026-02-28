@@ -1,0 +1,9 @@
+#!/usr/bin/env zsh
+if [[ ${1:-} == "cli" ]]; then
+  brew bundle install -f ~/.config/brew/cli.bf
+elif [[ ${1:-} == "gui" ]]; then
+  brew bundle install -f ~/.config/brew/cli.bf
+  brew bundle install -f ~/.config/brew/gui.bf
+elif [[ ${1:-} = "update" ]]; then
+  brew update && brew upgrade
+fi
